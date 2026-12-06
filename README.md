@@ -5,7 +5,7 @@
 Construyo productos completos: la API, la base de datos y la app que llega al usuario.
 Código claro, sistemas que escalan y procesos automatizados que ahorran horas.
 
-España · Trabajo en remoto · Disponible para proyectos freelance
+Fundador de Parrax Solutions · España · Trabajo en remoto · Disponible para proyectos freelance
 
 [parraxsolutions.com](https://www.parraxsolutions.com/) &nbsp;·&nbsp; [Portafolio](https://portafolio-psi-five-80.vercel.app) &nbsp;·&nbsp; [luisparrach22@gmail.com](mailto:luisparrach22@gmail.com)
 
@@ -15,7 +15,7 @@ España · Trabajo en remoto · Disponible para proyectos freelance
 
 | Proyecto | Descripción | Stack |
 | :-- | :-- | :-- |
-| **[Parrax Solutions](https://github.com/Luisparrach22/ParraxSolutions)**<br/><sub>[Ver web →](https://www.parraxsolutions.com/)</sub> | Web corporativa de un partner tecnológico B2B: software a medida, automatizaciones e integraciones. CI con typecheck, tests y build en cada push. | Next.js · TypeScript · Tailwind · Vitest |
+| **[Parrax Solutions](https://github.com/Luisparrach22/ParraxSolutions)**<br/><sub>[Ver web →](https://www.parraxsolutions.com/)</sub> | Web de mi empresa, partner tecnológico B2B: software a medida, automatizaciones e integraciones. CI con typecheck, tests y build en cada push. | Next.js · TypeScript · Tailwind · Vitest |
 | **[HabitOS](https://github.com/Luisparrach22/HabitOS)** | App de hábitos con mecánicas de juego. Cliente nativo en SwiftUI y cliente multiplataforma en Flutter sobre el mismo backend. | Swift · SwiftUI · Flutter · Supabase |
 | **[La Previa Maldita](https://github.com/Luisparrach22/La_Previa_Maldita)**<br/><sub>[Ver demo →](https://la-previa-maldita.vercel.app)</sub> | Plataforma para un evento universitario: registro, minijuegos, tienda, tickets con QR y panel de administración. | FastAPI · MySQL · Docker · pytest |
 | **[Biblioteca](https://github.com/Luisparrach22/Biblioteca)** | Sistema de gestión de biblioteca con persistencia en archivo y MySQL sincronizados al arrancar. | Java · MySQL · Docker |
