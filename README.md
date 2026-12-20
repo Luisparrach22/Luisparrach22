@@ -1,4 +1,4 @@
-# Luis Parra
+
 
 **Desarrollador de software · Backend y aplicaciones móviles**
 
